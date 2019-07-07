@@ -1,0 +1,5 @@
+Welcome to the Fast-Instagram-Account-View wiki!
+
+
+Username:`textbox`
+PassWord:`textbox`
